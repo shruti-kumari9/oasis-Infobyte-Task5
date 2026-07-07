@@ -1,0 +1,41 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #00c6ff, #0072ff);
+    color: #333;
+}
+
+.container {
+    max-width: 800px;
+    margin: 50px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+h1 {
+    color: #0072ff;
+}
+
+img {
+    width: 200px;
+    border-radius: 10px;
+    margin: 20px 0;
+}
+
+.intro {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+ul {
+    text-align: left;
+}
+
+blockquote {
+    background: #f1f1f1;
+    padding: 10px;
+    border-left: 5px solid #0072ff;
+    margin-top: 20px;
+}
